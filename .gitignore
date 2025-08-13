@@ -1,0 +1,7 @@
+# Ignore compiled classes and IDE files
+out/
+*.class
+*.log
+*.iml
+.idea/
+.DS_Store
