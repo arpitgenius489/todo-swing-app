@@ -30,9 +30,6 @@ This Java Swing To-Do App allows you to:
 - Edit existing tasks
 - Mark tasks as complete/incomplete
 - Delete individual tasks
-- Delete all tasks at once
-- Mark all tasks as completed
-- Enjoy a modern, responsive, and accessible UI
 
 ## Screenshots
 
